@@ -70,3 +70,8 @@ Thus the Zener diode characteristics were studied.
 ### Zener diode characteristics
 
 ![Zener diode I-V characteristic from LTspice](results/exp1-zener.png)
+
+
+### Line regulation
+
+![Zener regulator line response from LTspice](results/exp1-line-regulation.png)
